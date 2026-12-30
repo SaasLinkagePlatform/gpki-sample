@@ -18,7 +18,7 @@ function AuthProvider(props) {
   // 아래 authorizationServerUri는 개발 서버 URI 입니다. (테스트 및 개발용) - 실제 서비스 운영 시에는 "https://saas.go.kr/gpki" 로 호출해주세요
   // redirectUri 와 logOutRedirectUri 는 이용신청 시 입력하신 값으로 지정하시면 됩니다. 
   // 아래 값들은 시연 가능한 테스트용 정보입니다. 
-  const authorizationServerUri = "https://saas.go.kr/gpki-stg"
+  const authorizationServerUri = "https://saas.go.kr/stg/gpki"
   const clientId = "testclient"
   const clientSecret = "testsecretkey"
   const redirectUri = "http://localhost:5173/oauth2/callback"
